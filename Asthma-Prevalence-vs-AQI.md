@@ -46,14 +46,15 @@ Asthma is a lung condition that causes difficulty in breathing due to
 constricted airways in the lungs. Severity of the condition differs from
 person to person with some only experiencing minor inconveniences while
 others can experience debilitating and life-threatening challenges from
-the disease (Asthma). Poor air quality can impact those who suffer from
-asthma by causing their condition to worsen and trigger attacks
-(Tiotiu). Due to this, it is possible that air quality can affect the
-prevalence of asthma per state. We hypothesize that states that have a
-higher amounts of poor air quality days will have a higher prevalence of
-asthma. We predict that California will have the most poor air quality
-days and because of that they will also have the highest rates of asthma
-compared to other states.
+the disease (American Academy of Allergy, Asthma & Immunology, n.d.).
+Poor air quality can impact those who suffer from asthma by causing
+their condition to worsen and trigger attacks (Tee-Melegrito, 2023). Due
+to this, it is possible that air quality can affect the prevalence of
+asthma per state. We hypothesize that states that have a higher amounts
+of poor air quality days will have a higher prevalence of asthma. We
+predict that California will have the most poor air quality days and
+because of that they will also have the highest rates of asthma compared
+to other states.
 
 ``` r
 # Load the data
@@ -369,8 +370,7 @@ controlling.
 # REFERENCES
 
 1.  American Academy of Allergy, Asthma & Immunology. (n.d.). Your
-    questions answered on air pollution, wildfires and asthma. Retrieved
-    December 2, 2025, from
+    questions answered on air pollution, wildfires and asthma.
     <https://www.aaaai.org/tools-for-the-public/conditions-library/asthma/your-questions-answered-on-air-pollution-and-asthma>
 
 2.  Centers for Disease Control and Prevention. (2024, August 20).
