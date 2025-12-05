@@ -20,6 +20,8 @@ Ryan Colqui
 - [CONCLUSION](#conclusion)
 - [REFERENCES](#references)
 
+Table of Contents
+
 # ABSTRACT
 
 We investigated whether “poor” outdoor air quality is associated with
@@ -157,12 +159,13 @@ a Pearson correlation test.
 
 ## Air Quality Index table
 
-<img src="AQI Table.png" width="2138" /> The US Environmental Protection
-Agency (EPA) uses the US Air Quality Index (AQI) to measure and report
-outdoor air quality. The AQI includes six categories, each based on a
-range of index values. The higher the AQI value, the greater the air
-pollution, and the worse the air quality. We used this when acquiring
-the proportions.
+<img src="AQI Table.png" width="2138" />
+
+The US Environmental Protection Agency (EPA) uses the US Air Quality
+Index (AQI) to measure and report outdoor air quality. The AQI includes
+six categories, each based on a range of index values. The higher the
+AQI value, the greater the air pollution, and the worse the air quality.
+We used this when acquiring the proportions.
 
 ## Histogram
 
