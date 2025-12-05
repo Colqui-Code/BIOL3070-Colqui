@@ -1,7 +1,7 @@
 Asthma Prevalence vs AQI
 ================
 Ryan Colqui
-2025-12-02
+2025-12-05
 
 - [ABSTRACT](#abstract)
 - [BACKGROUND](#background)
@@ -19,8 +19,6 @@ Ryan Colqui
 - [DISCUSSION](#discussion)
 - [CONCLUSION](#conclusion)
 - [REFERENCES](#references)
-
-Table of Contents
 
 # ABSTRACT
 
@@ -353,7 +351,8 @@ our analyses showed us that California is actually the lowest asthma
 rates with a 8.7%. Our data also shows that states like Rhode Island,
 New Hampshire, and Vermont typically have the lowest amount of poor air
 quality days yet, report the highest percentages of Asthma with the high
-being 13.3%.
+being 13.3%. We also got roughly an 8.8% R-squared value meaning that
+theres roughly 90% of other confounding factors that are in play.
 
 # CONCLUSION
 
@@ -368,7 +367,11 @@ diagnosis, health education, and public health campaigns. For future
 studies to be able to gather a more accurate sample such as including
 demographics a more individual-level data or to employ a multivariate
 regression techniques that can isolate the effect of air quality while
-controlling.
+controlling. Another reason why we could have these confounding factors
+could be attributed to people not reporting to the CDC about their
+asthma and if people have asthma, they will move out of the areas with
+poor air quality. These are some things we should take into account when
+we are looking at our results.
 
 # REFERENCES
 
